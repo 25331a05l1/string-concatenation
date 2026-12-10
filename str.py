@@ -1,5 +1,0 @@
-a=input("enter your first string:")
-b=input("enter your second string:")
-c=input("enter your third string:")
-print("string concatenation without space=",a+b+c)
-print("string concatenation with space=",a+" "+b+" "+c)
